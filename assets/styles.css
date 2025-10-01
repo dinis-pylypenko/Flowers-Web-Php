@@ -1,0 +1,63 @@
+:root{
+  --pink:#ff4da6;
+  --pink-dark:#e63d92;
+  --blue:#3b82f6;
+  --blue-dark:#2563eb;
+}
+
+body{ color:#111; }
+
+/* ===== NAV ===== */
+.navbar{ background:#fff; border-bottom:1px solid #eee; }
+.navbar-brand{ font-weight:800; }
+.navbar-nav .nav-link{
+  color:#111;                    /* чорний */
+  font-weight:600;
+  margin:0 8px; padding:.55rem 1rem;
+  border-radius:12px; transition:.18s;
+}
+.navbar-nav .nav-link:hover{ background:rgba(0,0,0,.05); }
+.navbar-nav .nav-link.active{
+  background:var(--pink); color:#fff !important;
+  box-shadow:0 6px 14px rgba(255,77,166,.25);
+}
+
+/* ===== HERO ===== */
+.hero-wrap{ position:relative; width:100%; overflow:hidden; border-radius:12px; }
+.hero-img{ width:100%; height:auto; display:block; }
+.hero-overlay{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; z-index:2; }
+.btn-hero{ font-size:1.2rem; }
+.btn-brand{
+  background:var(--pink); color:#fff; font-weight:800; letter-spacing:.2px;
+  padding:1.05rem 2.1rem; border:none; border-radius:14px;
+  box-shadow:0 10px 24px rgba(255,77,166,.28);
+}
+.btn-brand:hover{ background:var(--pink-dark); }
+
+/* ===== PRODUCTS ===== */
+.card-img-popular{ height:420px; object-fit:cover; background:#fff; }
+.price-qty{ display:flex; align-items:center; justify-content:space-between; gap:.5rem; }
+.price-qty .price{ font-weight:700; }
+.qty-input{ width:78px; text-align:center; }
+.btn-blue{ background:var(--blue); border:2px solid var(--blue); color:#fff; font-weight:700; border-radius:.5rem; }
+.btn-blue:hover{ background:var(--blue-dark); border-color:var(--blue-dark); }
+
+/* ====== Легка промо-карусель (JS/CSS) ====== */
+.promo-slider{position:relative;border-radius:12px;overflow:hidden;background:#fff}
+.promo-track{display:flex;transition:transform .45s ease}
+.promo-slide{min-width:100%;height:360px;display:flex;align-items:center;justify-content:center;}
+.promo-slide img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+
+/* controls */
+.promo-control{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.35);
+  color:#fff;border:0;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  cursor:pointer;z-index:5}
+.promo-control:hover{background:rgba(0,0,0,.5)}
+.promo-control.prev{left:10px}
+.promo-control.next{right:10px}
+
+/* dots */
+.promo-dots{position:absolute;left:0;right:0;bottom:10px;display:flex;gap:8px;justify-content:center;z-index:6}
+.promo-dot{width:10px;height:10px;border-radius:50%;border:none;background:#ff4da6;opacity:.35;cursor:pointer}
+.promo-dot.is-active{opacity:1}
+
